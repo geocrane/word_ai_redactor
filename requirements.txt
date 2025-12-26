@@ -1,0 +1,9 @@
+# Core library for Word Automation (Windows only)
+pywin32==306
+
+# UI library (if we choose PyQt later, otherwise Tkinter is built-in)
+# PyQt6
+
+# AI libraries (future)
+# torch
+# transformers
